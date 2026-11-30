@@ -19,7 +19,7 @@ Helix 2: Grace Miller
 
 Helix 3: Bohao Wang
 
-Helix 4: 
+Helix 4: Tanor Andre
 
 Helix 5: 
 
