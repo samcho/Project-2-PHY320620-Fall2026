@@ -21,9 +21,9 @@ Helix 3: Bohao Wang
 
 Helix 4: Tanor Andre
 
-Helix 5: 
+Helix 5: Tanor Andre
 
-Helix 6: 
+Helix 6: Tanor Andre
 
 Helix 7: Luna Basnet
 
